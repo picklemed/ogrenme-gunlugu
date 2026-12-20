@@ -5,3 +5,4 @@ Bu depoda yazılım ve geliştirme araçları üzerine öğrendiğim konuları k
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 20.12.2026 | Git Dalları ile Çalışma | [notlar/git-dallari.md](notlar/git-dallari.md) |
